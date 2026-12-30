@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Counter</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background-color: rgb(0, 0, 0);
+            font-family: Arial, sans-serif;
+        }
+
+        .counter {
+            text-align: center;
+            color: white;
+        }
+
+        #count {
+            font-size: 3rem;
+            margin: 0 0 20px;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="counter">
+        <p id="count">0</p>
+        <button id="clickMe" type="button">Click Me</button>
+    </div>
+
+    <script>
+        let clicks = 0;
+        const count = document.getElementById("count");
+
+        document.getElementById("clickMe").addEventListener("click", () => {
+            clicks += 1;
+            count.textContent = clicks;
+        });
+    </script>
+</body>
+
+</html>
